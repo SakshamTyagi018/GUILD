@@ -11,3 +11,7 @@ ios/
 
 expo-env.d.ts
 # @end expo-cli
+# Environment files
+.env
+.env.*
+!.env.example

@@ -9,12 +9,46 @@
     "newArchEnabled": true,
     "plugins": [
       "expo-router",
-      ["expo-camera", { "cameraPermission": "GUILD uses your camera to scan a merchant payment QR code. It never initiates a payment." }],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "GUILD uses your camera to scan a merchant payment QR code. It never initiates a payment."
+        }
+      ],
       "expo-sharing",
-      ["expo-contacts", { "contactsPermission": "GUILD reads contacts only when you choose people to add to a group." }]
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "GUILD reads contacts only when you choose people to add to a group."
+        }
+      ]
     ],
-    "experiments": { "typedRoutes": true },
-    "android": { "package": "com.guild.payments", "adaptiveIcon": { "backgroundColor": "#100D18" } },
-    "ios": { "bundleIdentifier": "com.guild.payments" }
+    "experiments": {
+      "typedRoutes": true
+    },
+    "android": {
+      "package": "com.guild.payments",
+      "adaptiveIcon": {
+        "backgroundColor": "#100D18"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_CONTACTS",
+        "android.permission.WRITE_CONTACTS"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.guild.payments"
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "44a9c05d-be3d-48ed-8f74-626b26e56926"
+      }
+    }
   }
 }
