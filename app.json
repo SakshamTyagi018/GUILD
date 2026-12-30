@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "GUILD",
+    "slug": "guild",
+    "scheme": "guild",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      ["expo-camera", { "cameraPermission": "GUILD uses your camera to scan a merchant payment QR code. It never initiates a payment." }],
+      "expo-sharing",
+      ["expo-contacts", { "contactsPermission": "GUILD reads contacts only when you choose people to add to a group." }]
+    ],
+    "experiments": { "typedRoutes": true },
+    "android": { "package": "com.guild.payments", "adaptiveIcon": { "backgroundColor": "#100D18" } },
+    "ios": { "bundleIdentifier": "com.guild.payments" }
+  }
+}
